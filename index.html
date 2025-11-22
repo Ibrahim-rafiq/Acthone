@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Social Media App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Mini Social Media App</h2>
+
+<!-- Login/Signup Forms --> 
+<div id="auth-container">
+  <div id="signup-form">
+    <h3>Signup</h3>
+    <input type="text" id="signup-username" placeholder="Username">
+    <input type="email" id="signup-email" placeholder="Email">
+    <input type="password" id="signup-password" placeholder="Password">
+    <button id="signup-btn">Signup</button>
+    <p>Already have an account? <span id="show-login">Login</span></p>
+  </div>
+
+  <div id="login-form" style="display:none;">
+    <h3>Login</h3>
+    <input type="email" id="login-email" placeholder="Email">
+    <input type="password" id="login-password" placeholder="Password">
+    <button id="login-btn">Login</button>
+    <p>Don't have an account? <span id="show-signup">Signup</span></p>
+  </div>
+</div>
+
+<!-- App Content -->
+<div id="app-container" style="display:none;">
+  <button id="logout-btn">Logout</button>
+
+  <!-- Create Post -->
+  <div id="create-post">
+    <textarea id="post-text" placeholder="Write your post..."></textarea>
+    <input type="text" id="post-image" placeholder="Image URL (optional)">
+    <button id="post-btn">Post</button>
+  </div>
+
+  <!-- Search Posts -->
+  <input type="text" id="search-bar" placeholder="Search posts...">
+
+  <!-- Sort/Filter -->
+  <select id="sort-filter">
+    <option value="latest">Latest First</option>
+    <option value="oldest">Oldest First</option>
+  </select>
+
+  <!-- Posts Feed -->
+  <div id="feed"></div>
+</div>
+
+<script src="app.js "></script>
+</body>
+</html>
